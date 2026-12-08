@@ -1,0 +1,20 @@
+{
+  "name": "spiffworkflow",
+  "package": "SpiffWorkflow",
+  "version": "1.0.0",
+  "title": "مكتبة spiffworkflow — مكتبة SpiffWorkflow للغة APL للغة APL",
+  "description": "مكتبة SpiffWorkflow للغة APL. كلمات عربية للغة APL تلف حزمة SpiffWorkflow.",
+  "entry": "spiffworkflow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "SpiffWorkflow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spiffworkflow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spiffworkflow"
+}
