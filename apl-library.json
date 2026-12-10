@@ -3,7 +3,7 @@
  "package": "SpiffWorkflow",
  "version": "1.0.0",
  "title": "مكتبة spiffworkflow للغة APL",
- "description": "مكتبة SpiffWorkflow للغة APL. كلمات عربية للغة APL تلف حزمة SpiffWorkflow.",
+ "description": "تنفيذ سير العمل ومخططات BPMN بأسماء عربية: المهام والقواعد.",
  "entry": "spiffworkflow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
